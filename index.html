@@ -117,13 +117,7 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--
 #formOk { color: #9be5c0; font-weight: 700; margin: 0; }
 
 /* Pie de página */
-footer { background: #071f2b; color: #cfe0e6; padding: 3rem 1.2rem 1.5rem; }
-.cols { max-width: 72rem; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
-footer h3 { color: var(--blanco); font-size: .85rem; margin-bottom: .8rem; }
-footer a { display: block; color: #cfe0e6; text-decoration: none; margin-bottom: .4rem; font-size: .9rem; }
-footer a:hover { color: var(--coral); }
-footer p { margin: 0 0 .5rem; font-size: .9rem; }
-footer .copy { text-align: center; margin-top: 2rem; font-size: .8rem; }
+
 
 /* Responsivo */
 @media (max-width: 800px) {
@@ -466,7 +460,6 @@ document.querySelectorAll("[data-buscar]").forEach((a) => a.addEventListener("cl
   pintarLugares();
 }));
 
-/* ---------- Inicio ---------- */
 pintarChips();
 pintarLugares();
 pintarItinerario();
